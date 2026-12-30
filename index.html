@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel Amado, product designer</title>
+<meta name="description" content="Daniel Amado is a Latin American product designer. Move the lens over his work to see how each piece was made.">
+<meta property="og:url" content="https://dani-amado-design.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Daniel Amado, product designer">
+<meta property="og:description" content="Looks simple. It never is. Move the lens to see what is underneath.">
+<meta property="og:image" content="https://dani-amado-design.github.io/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#010101">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23010101'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%232433ff' stroke='%23ff4a5a' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="lens" id="lens" hidden>
+  <button class="lens-handle" id="lens-handle" type="button" aria-describedby="lens-help" aria-label="Lens">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3v18M3 12h18M12 3l-3 3m3-3 3 3M12 21l-3-3m3 3 3-3M3 12l3-3m-3 3 3 3M21 12l-3-3m3 3-3 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+</div>
+<p id="lens-help" class="sr">Arrow keys move the lens. Plus and minus change its size.</p>
+
+<header class="top">
+  <a class="home" href="#main">Daniel Amado</a>
+  <nav aria-label="Sections">
+    <a href="#now">Now</a><a href="#soy">Soy Rappi</a><a href="#vibe">Vibe coding</a><a href="#career">Career</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero" data-chapter aria-label="Introduction">
+  <div class="stage hero-stage">
+    <div class="surface">
+      <p class="lead">Looks simple.</p>
+      <img class="portrait" src="assets/portrait.jpg" width="662" height="1000" alt="Daniel Amado, product designer, arms crossed, lit in red and blue.">
+      <h1 class="name" aria-label="Daniel Amado"><span class="word" aria-hidden="true">Daniel</span> <span class="word" aria-hidden="true">Amado</span></h1>
+    </div>
+    <div class="under blueprint">
+      <p class="lead">It never is.</p>
+      <div class="portrait"><img src="assets/portrait.jpg" alt=""></div>
+      <p class="name"><span class="word">Daniel</span> <span class="word">Amado</span></p>
+      <!-- The extra jobs. Each shows only while the lens is on it. Position with
+           --nx and --ny (--mx and --my on phones), in % of the hero. -->
+      <div class="notes">
+        <p class="note-pin" style="--nx:6%;--ny:33%;--mx:5%;--my:19%">Can you do the research too?</p>
+        <p class="note-pin" style="--nx:30%;--ny:42%;--mx:50%;--my:19%">And write the copy?</p>
+        <p class="note-pin" style="--nx:9%;--ny:54%;--mx:5%;--my:30%">A quick animation?</p>
+        <p class="note-pin" style="--nx:82%;--ny:13%;--mx:4%;--my:41%">A little 3D, maybe?</p>
+        <p class="note-pin" style="--nx:79%;--ny:55%;--mx:4%;--my:53%">Fix my slides by 5?</p>
+        <p class="note-pin" style="--nx:61%;--ny:58%;--mx:46%;--my:57%">Can you also code it? <b>You’re looking at it.</b></p>
+      </div>
+    </div>
+  </div>
+  <p class="hint"><span id="hunt" role="status">Everyone wants a unicorn designer. Find the extra jobs with the lens.</span></p>
+</section>
+
+<section id="now" data-chapter>
+  <div class="wrap now-head">
+    <h2>What do I do now?</h2>
+    <p class="big">I design Soy Rappi, the app couriers work with. And I build small apps with AI.</p>
+  </div>
+  <div class="stage moment" data-lens="1.45">
+    <div class="surface">
+      <p>You see a button.</p>
+      <span class="moment-button">Accept order</span>
+    </div>
+    <div class="under">
+      <canvas data-street aria-hidden="true"></canvas>
+      <p>I see a wet thumb, a red light and four more blocks.</p>
+      <span class="moment-button">Accept order</span>
+    </div>
+  </div>
+  <div class="wrap now-body">
+    <p>From a motorcycle, a button is a different thing. The screen is wet, one hand is busy and the light is about to change. I look for that moment first. Then I design every detail around it: the size of the target, the order of the words, the color of the screen at night.</p>
+    <p>I work this way on Soy Rappi every day. I use the same eye when I build my own apps with AI.</p>
+  </div>
+</section>
+
+<section id="soy" data-chapter>
+  <div class="head wrap">
+    <h2>A courier shouldn’t have to learn the app twice.</h2>
+    <p>That is what a design system is for. When buttons, colors and messages behave the same on every screen, couriers can act without stopping to read. The team stops redrawing the same parts and solves new problems. And one careful decision reaches every courier at once.</p>
+  </div>
+  <div class="wrap">
+    <div class="stage board-stage" data-clone="specs" data-through>
+      <div class="surface board">
+        <div class="cell c-radius"><label class="cmp range">Round the corners <output>14 px</output><input type="range" min="0" max="26" value="14" data-radius></label></div>
+        <div class="cell"><button class="cmp button action" type="button">Accept order</button></div>
+        <div class="cell"><button class="cmp button line-button" type="button">Pass</button></div>
+        <div class="cell"><label class="cmp switch"><input type="checkbox" checked><span></span>Connected</label></div>
+        <div class="cell c-wide"><fieldset class="cmp segment"><legend class="sr">Quick reply</legend><label><input type="radio" name="reply" checked><span>I’m here</span></label><label><input type="radio" name="reply"><span>5 min away</span></label><label><input type="radio" name="reply"><span>Call me</span></label></fieldset></div>
+        <div class="cell c-wide"><div class="cmp card"><i class="stopdot"></i><div><b>Bakery on 7th Street</b><p>Pick up in 6 min</p></div><span class="chip">On the way</span></div></div>
+        <div class="cell"><p class="cmp toast">Order delivered</p></div>
+      </div>
+    </div>
+    <p class="note">Round the corners here. Every screen below follows, because they are built from the same parts.</p>
+  </div>
+
+  <div class="head wrap night-head">
+    <h2>Couriers work at night too.</h2>
+    <p>A bright screen on a dark street is one more thing to fight. Dark mode lowers the glare, keeps the next action easy to find and is kinder to tired eyes. Move the lens and let the night in.</p>
+  </div>
+  <div class="stage soy-stage" data-clone="dark" data-lens="1.6">
+    <div class="surface soy" data-theme="light">
+      <canvas class="snow" aria-hidden="true"></canvas>
+      <div class="phones">
+        <div class="phone">
+          <div class="bar"><span>9:41</span><b class="pill ok">Connected</b></div>
+          <svg class="map" viewBox="0 0 260 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="road"><path d="M-10 60 270 20M-10 150 270 110M-10 235 270 205M50-10 80 260M140-10 165 260M215-10 235 260"/></g><path class="route" d="M72 190 67 138 156 125 150 78 222 68"/><circle class="dot" cx="72" cy="190" r="9"/><circle class="pin" cx="222" cy="68" r="9"/></svg>
+          <div class="sheet"><small>Right now</small><strong>High demand near you</strong><p>5 orders waiting within 1 km</p><span class="btn">See the zone</span></div>
+        </div>
+        <div class="phone">
+          <div class="bar"><span>9:41</span><b class="pill">0:24</b></div>
+          <div class="body"><small>New order</small><strong class="big">$9.200</strong><p>2.4 km, about 14 min</p>
+            <div class="stop"><i></i><div><b>Pick up</b><p>Bakery on 7th Street</p></div></div>
+            <div class="stop end"><i></i><div><b>Drop off</b><p>Apartment 402</p></div></div>
+          </div>
+          <div class="sheet"><span class="btn">Accept order</span><span class="btn quiet">Pass</span></div>
+        </div>
+        <div class="phone">
+          <div class="bar"><span>9:41</span><b class="pill">Today</b></div>
+          <div class="body"><small>Earnings</small><strong class="big">$84.500</strong><p>11 orders, 6 h connected</p>
+            <div class="bars" aria-hidden="true"><i style="height:34%"></i><i style="height:52%"></i><i style="height:41%"></i><i style="height:68%"></i><i style="height:58%"></i><i class="now" style="height:92%"></i><i style="height:22%"></i></div>
+            <div class="line"><span>Tips</span><b>$12.300</b></div><div class="line"><span>Bonus</span><b>$8.000</b></div>
+          </div>
+        </div>
+      </div>
+      <div class="hours">
+        <div class="hour day"><strong>Noon.</strong><p>Full sun, one free hand and a screen that has to speak up.</p></div>
+        <div class="hour night" aria-hidden="true"><strong>Midnight.</strong><p>Cold air, quiet streets and a screen that lowers its voice.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="head wrap built-head">
+    <h2>Then I built it.</h2>
+    <p>I didn’t stop at the screens. I wrote the dark mode in the app’s repository, using Visual Studio Code and Claude. It’s about to roll out to couriers. Pass the lens over each part to see it at night.</p>
+  </div>
+  <div class="stage" data-clone="dark">
+    <div class="surface soy built" data-theme="light">
+      <ol class="tiles">
+        <li><div class="show" aria-hidden="true"><i class="tok" style="--c:var(--canvas)"></i><i class="tok" style="--c:var(--raised)"></i><i class="tok" style="--c:var(--road)"></i><i class="tok" style="--c:var(--accent)"></i><i class="tok" style="--c:var(--ok)"></i><i class="tok" style="--c:var(--ink)"></i></div><h3>Dark tokens</h3><p>A dark set of color tokens, to pair with the light one.</p></li>
+        <li><div class="show" aria-hidden="true"><i class="mini"><b></b><b></b><b></b><b></b></i><i class="mini"><b></b><b></b><b></b><b></b></i><i class="mini"><b></b><b></b><b></b><b></b></i></div><h3>A dark theme</h3><p>Built from those tokens, inside the app’s own repository.</p></li>
+        <li><div class="show" aria-hidden="true"><span class="xml"><i class="mini"><b></b><b></b><b></b><b></b></i><em>XML</em></span></div><h3>A rule for the exceptions</h3><p>It covers the XML screens that didn’t follow the light tokens.</p></li>
+        <li><div class="show" aria-hidden="true"><span class="modes"><b class="is-day">Light</b><b class="is-night">Dark</b><b>Automatic</b></span></div><h3>Light, dark or automatic</h3><p>A selector, so couriers choose how the app looks.</p></li>
+        <li><div class="show" aria-hidden="true"><i class="logo is-day"><svg viewBox="0 0 48 48"><path d="M24 8a13 13 0 0 0-13 13c0 9 13 19 13 19s13-10 13-19A13 13 0 0 0 24 8Zm0 18a5 5 0 1 1 0-10 5 5 0 0 1 0 10Z"/></svg></i><i class="logo is-night"><svg viewBox="0 0 48 48"><path d="M24 8a13 13 0 0 0-13 13c0 9 13 19 13 19s13-10 13-19A13 13 0 0 0 24 8Zm0 18a5 5 0 1 1 0-10 5 5 0 0 1 0 10Z"/></svg></i></div><h3>A logo for each mode</h3><p>One more selector, for the logo.</p></li>
+      </ol>
+    </div>
+  </div>
+  <p class="wrap note">Screens and parts redrawn for this portfolio with sample data. They are not product screens.</p>
+</section>
+
+<section id="vibe" class="wrap" data-chapter>
+  <div class="head">
+    <h2>Vibe coding, in miniature</h2>
+    <p>I bring the idea and the eye for detail. AI helps me write the code. Each project has its own small world: turn it, poke it, then go inside.</p>
+  </div>
+  <div class="worlds">
+    <article class="world" data-world="tennis">
+      <div class="stage diorama" data-lens=".5"><canvas class="surface" tabindex="0" role="img" aria-label="Miniature tennis court with two players in a rally. Arrow keys turn it."></canvas><canvas class="under"></canvas></div>
+      <div class="world-text"><h3>Tennis training path</h3><p>Eye and reaction drills for tennis players.</p>
+      <div class="actions"><button class="button" type="button" data-enter>Go inside</button><button class="button line-button" type="button" data-act>Rain tennis balls</button></div></div>
+    </article>
+    <article class="world" data-world="trip">
+      <div class="stage diorama" data-lens=".5"><canvas class="surface" tabindex="0" role="img" aria-label="Miniature island with a train, a town, a lake with a ferry and a plane. Arrow keys turn it."></canvas><canvas class="under"></canvas></div>
+      <div class="world-text"><h3>Trip planner</h3><p>A whole trip in one place, day by day.</p>
+      <div class="actions"><button class="button" type="button" data-enter>Go inside</button><button class="button line-button" type="button" data-act>Speed up the train</button></div></div>
+    </article>
+    <article class="world wide-world" data-world="desk">
+      <div class="stage diorama" data-lens=".5"><canvas class="surface" tabindex="0" role="img" aria-label="Miniature designer’s room with a desk, a lamp, a record player and this page on the monitor. Arrow keys turn it."></canvas><canvas class="under"></canvas></div>
+      <div class="world-text"><h3>This portfolio</h3><p>The room where the page you are reading was made.</p>
+      <div class="actions"><button class="button" type="button" data-enter>Go inside</button><button class="button line-button" type="button" data-act>Turn off the lamp</button></div></div>
+    </article>
+  </div>
+</section>
+
+<section id="career" class="wrap" data-chapter>
+  <div class="head">
+    <h2>Career journey</h2>
+    <p>I’m a Latin American product designer, passionate about details and how people understand interfaces. Since 2016 I’ve worked across e-commerce, fintech, education and AI. What I did in each place is under its line.</p>
+    <button class="toggle" type="button">Show the work</button>
+  </div>
+  <div class="journey" data-world="journey">
+  <div class="stage diorama ride" data-lens=".6">
+    <canvas class="surface" tabindex="0" role="img" aria-label="Miniature mountain road. A courier rides past one landmark for each job, from 2016 at the bottom to today at the top. Arrow keys turn it."></canvas>
+    <canvas class="under"></canvas>
+  </div>
+  <!-- One <li> per role, newest first. .surface is where, .under is what I did there. -->
+  <div class="journey-list">
+  <ol class="rows">
+    <li class="stage row">
+      <div class="surface"><span class="when">Now</span><h3>Rappi</h3><span class="what">Product designer, Fulfillment for couriers</span></div>
+      <div class="under"><p>I lead design for the product couriers use. The focus is accessibility and scalability, with AI as a daily tool for the team.</p></div>
+    </li>
+    <li class="stage row">
+      <div class="surface"><span class="when">2022 to 2023</span><h3>RappiPay</h3><span class="what">Product designer</span></div>
+      <div class="under"><p>Products and features that scale across countries and teams, built with business intelligence, developers and marketing. I also maintained the design system.</p></div>
+    </li>
+    <li class="stage row">
+      <div class="surface"><span class="when">2022</span><h3>Nugget</h3><span class="what">Product designer, Workforce</span></div>
+      <div class="under"><p>I built the second version of Workforce and grew the design system, working closely with the data science team.</p></div>
+    </li>
+    <li class="stage row">
+      <div class="surface"><span class="when">2021</span><h3>Rappi</h3><span class="what">Product designer, partner portal</span></div>
+      <div class="under"><p>I iterated on the B2B portal and created new features, like Insights by Rappi.</p></div>
+    </li>
+    <li class="stage row">
+      <div class="surface"><span class="when">2021</span><h3>Freelance</h3><span class="what">Product designer</span></div>
+      <div class="under"><p>Products for R5, Mo Technologies, and Google News Initiative and Teach for All with Giving agency.</p></div>
+    </li>
+    <li class="stage row">
+      <div class="surface"><span class="when">2020</span><h3>Kuepa</h3><span class="what">UX team lead, education technology</span></div>
+      <div class="under"><p>We rebuilt the main products from their definition, with a new design system, and made them ready for programs like Princeton University live sessions.</p></div>
+    </li>
+    <li class="stage row">
+      <div class="surface"><span class="when">2019</span><h3>Pet e-commerce</h3><span class="what">Web designer</span></div>
+      <div class="under"><p>I planned the UX and UI, then built it too: front end in VTEX, database integrations and jQuery requests.</p></div>
+    </li>
+    <li class="stage row">
+      <div class="surface"><span class="when">2018</span><h3>Makroingenieria</h3><span class="what">Web and visual designer</span></div>
+      <div class="under"><p>Web and visual design, in the year I graduated as a visual designer.</p></div>
+    </li>
+    <li class="stage row">
+      <div class="surface"><span class="when">2016</span><h3>Chois Group</h3><span class="what">Web and visual designer</span></div>
+      <div class="under"><p>Where it started: web and visual design.</p></div>
+    </li>
+  </ol>
+  <p class="note">Alongside: the <a href="https://dribbble.com/Dani_Amado_">Califfo Hotel rebrand</a> in 2024, and a <a href="https://daniel-amado-portfolio.notion.site/Haptics-bbf5f15dc5ef49ef9f5f042794a07d0a">guide to haptics</a>.</p>
+  </div>
+  </div>
+
+  <div class="shots">
+    <figure>
+      <div class="stage shot">
+        <img class="surface" src="assets/rappipay-home.jpg" width="1200" height="901" loading="lazy" alt="Three phones showing the RappiPay home view with balance, card and discounts.">
+        <div class="under"><img src="assets/rappipay-home.jpg" alt="" loading="lazy"><p>Halfway through, the models had drifted from the goals. We went back to the insights before drawing another screen.</p></div>
+      </div>
+      <figcaption>RappiPay home view <a href="https://daniel-amado-portfolio.notion.site/Building-a-new-home-view-429f5aaee5cf4e52a6ee32bde5c00c4d">Read the case on Notion</a></figcaption>
+    </figure>
+    <figure>
+      <div class="stage shot">
+        <img class="surface" src="assets/loop-app.jpg" width="1200" height="800" loading="lazy" alt="Three phones showing Loop: sign in, player and genre shortcuts.">
+        <div class="under"><img src="assets/loop-app.jpg" alt="" loading="lazy"><p>The Figma file is public. Duplicate it, take it apart, build on it.</p></div>
+      </div>
+      <figcaption>Loop <a href="https://www.behance.net/gallery/160538377/Loop-music-app">See it on Behance</a> <a href="https://www.figma.com/community/file/1192561492900070768/loop-app-showcase">Open the Figma file</a></figcaption>
+    </figure>
+  </div>
+</section>
+
+</main>
+
+<footer id="contact" class="wrap">
+  <h2>Currently I’m open to new opportunities and projects.</h2>
+  <a class="button big-button" href="https://www.linkedin.com/in/daniel-amado-85442517a/">Write to me on LinkedIn</a>
+  <ul>
+    <li><a href="tel:+573507406789">+57 350 7406789</a></li>
+    <li><a href="https://daniel-amado-portfolio.notion.site/Daniel-Amado-79130b7d45e4470691a4021c6abfab00">Notion</a></li>
+    <li><a href="https://dribbble.com/Dani_Amado_">Dribbble</a></li>
+    <li><a href="https://www.instagram.com/amado_vl/">Instagram</a></li>
+    <li><a href="https://github.com/dani-amado-design">GitHub</a></li>
+  </ul>
+</footer>
+
+<dialog id="inside" aria-labelledby="inside-title">
+  <div class="inside-view"></div>
+  <div class="inside-panel">
+    <button class="button line-button" type="button" data-leave autofocus>Go back</button>
+    <h2 id="inside-title"></h2>
+    <p id="inside-intro"></p>
+    <ol id="inside-steps"></ol>
+    <div id="inside-detail" aria-live="polite"></div>
+    <p id="inside-links"></p>
+  </div>
+</dialog>
+
+<script src="lens.js"></script>
+<script src="site.js"></script>
+<script type="module" src="worlds.js"></script>
+</body>
+</html>
